@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">AndroidOtskok</string>
+    <string name="admin_section">Админская часть</string>
+    <string name="search_board">Поиск платы</string>
+    <string name="board_status">Статус платы</string>
+    <string name="locks_status">Статус замков</string>
+    <string name="open_cell">Открыть ячейку</string>
+    <string name="status_placeholder">Здесь будет статус</string>
+</resources>
